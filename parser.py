@@ -2247,7 +2247,8 @@ def _ru_note(hostport, res):
     ts = []
     for val in (res or {}).values():
         try:
-          if isinstance(item, dict) and "time" in item and "error" not in item:
+            item = val[0]
+            if isinstance(item, dict) and "time" in item and "error" not in item:
                 ts.append(float(item["time"]) * 1000)
         except Exception:
             continue
@@ -3097,7 +3098,7 @@ async def select_best(session, items):
             _ru_nodes = await ru_load_nodes(session)
         if not _ru_nodes:
             print("[!] check-host.net: российские узлы недоступны — проверка «из РФ» пропущена")
-                      use_ru = False
+            use_ru = False
         else:
             print(f"[i] Проверка «из РФ»: узлы {', '.join(n.split('.')[0] for n in _ru_nodes)}")
 
