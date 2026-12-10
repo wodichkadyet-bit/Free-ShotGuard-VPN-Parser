@@ -2,7 +2,7 @@ name: Update ShotGuard VPN subscription
 
 on:
   schedule:
-    - cron: "0 */4 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -36,6 +36,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add subscription.txt
-          [ -f tg_links.json ] && git add tg_links.json || true
           git diff --cached --quiet || git commit -m "Update subscription"
           git push
