@@ -35,7 +35,6 @@ from urllib.parse import urlparse, parse_qs, unquote, quote
 
 SOURCES = [
     "https://alley.serv00.net/other",
-    "https://rostunnel.vercel.app/mega.txt",
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
     "https://meowcat.me/vpn",
     "https://sub.namazvpn.workers.dev",
@@ -46,9 +45,6 @@ SOURCES = [
     "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
     "https://raw.githubusercontent.com/korol5028/korol-vpn/main/Pohyu.txt",
     "https://clck.ly/3WnEfT", #Unlisted
-    "https://gidroksi.fun/free",
-    "https://sub.safecdn.eu.cc/sub",
-    "https://tshbotpopup.ru/subscriptions/04920673-035c-410d-94e4-5b1469d3fb6f.txt",
     "https://github.com/theakres/VPN/raw/main/all", #akres
     "https://is.wepogp.gay/bypass-hwid-lock-3z5O6BFAaJQzGlamvtSo?payload=F6wVeTN5txs/L16UBu%2BIsLM02HYYIMn5pHkx/X5QLglR/q9gUb%2BlC/C1LQ7xYwImR4L8KWbfibJOpbWABWX/7m9Z02x9Em%2BVpuTMNyEqQCG8PBJ9ghJGhdGGR0f5ChPq",
 ]
