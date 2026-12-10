@@ -36,16 +36,16 @@ from urllib.parse import urlparse, parse_qs, unquote, quote
 SOURCES = [
     "https://alley.serv00.net/other",
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
-    "https://meowcat.me/vpn",
-    "https://sub.namazvpn.workers.dev",
+    "https://tgmansion.fun/sub/1d6deaf2f7e50f09/wl",
     "https://raw.githubusercontent.com/Ilyacom4ik/free-v2ray-2026/refs/heads/main/subscriptions/FreeCFGHub1.txt",
-    "https://sub.vlessfo.ru/vlessforu/working_configs.txt", #vlessforu
-    "https://admin2.vspboost.ru/s/rZ7ekY", #vsp
+    "https://bit.ly/SubMain",
     "https://raw.githubusercontent.com/OceaniaVPN/StekloVPN/refs/heads/main/configs/okeania_auto.txt",
     "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
     "https://raw.githubusercontent.com/korol5028/korol-vpn/main/Pohyu.txt",
-    "https://clck.ly/3WnEfT", #Unlisted
-    "https://github.com/theakres/VPN/raw/main/all", #akres
+    "https://clck.ly/3WnEfT",
+    "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/allhiddifyvpn",
+    "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
+    "https://github.com/theakres/VPN/raw/main/all",
     "https://is.wepogp.gay/bypass-hwid-lock-3z5O6BFAaJQzGlamvtSo?payload=F6wVeTN5txs/L16UBu%2BIsLM02HYYIMn5pHkx/X5QLglR/q9gUb%2BlC/C1LQ7xYwImR4L8KWbfibJOpbWABWX/7m9Z02x9Em%2BVpuTMNyEqQCG8PBJ9ghJGhdGGR0f5ChPq",
 ]
 
