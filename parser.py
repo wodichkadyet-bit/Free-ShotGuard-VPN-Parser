@@ -33,7 +33,10 @@ from urllib.parse import urlparse, parse_qs, unquote, quote
 # ============================================================
 
 SOURCES = [
-    "https://freevpn.happcluchi.workers.dev",
+    "https://alley.serv00.net/other",
+    "https://rostunnel.vercel.app/mega.txt",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
+    "https://t.me/outlineOpenKey",
     "https://meowcat.me/vpn",
     "https://sub.namazvpn.workers.dev",
     "https://raw.githubusercontent.com/Ilyacom4ik/free-v2ray-2026/refs/heads/main/subscriptions/FreeCFGHub1.txt",
