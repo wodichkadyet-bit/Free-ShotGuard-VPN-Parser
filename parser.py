@@ -47,6 +47,15 @@ SOURCES = [
     "https://github.com/Remiuc0ff/vpn-hiddifycode/raw/refs/heads/main/sigridforum",
     "https://github.com/theakres/VPN/raw/main/all",
     "https://is.wepogp.gay/bypass-hwid-lock-3z5O6BFAaJQzGlamvtSo?payload=F6wVeTN5txs/L16UBu%2BIsLM02HYYIMn5pHkx/X5QLglR/q9gUb%2BlC/C1LQ7xYwImR4L8KWbfibJOpbWABWX/7m9Z02x9Em%2BVpuTMNyEqQCG8PBJ9ghJGhdGGR0f5ChPq",
+    "https://freevpn.happcluchi.workers.Dev",    
+    "https://gitverse.ru/api/repos/SlavaKat/FreeProxyNova/raw/branch/master/🆓ProxyNova ❯ 🗽🕊✊ Ручной выбор Обход БС (Тест)",
+    "https://gitverse.ru/api/repos/gidro/white/raw/branch/master/subscription.txt",
+    "https://raw.githubusercontent.com/btsk161/Freeinternet_byMygalaru.github.io/refs/heads/main/premium.txt",
+    "https://raw.githubusercontent.com/gazeta404/rain_vpn_bs/main/bs.txt",
+    "https://raw.githubusercontent.com/flaafix/AetrisVPN-white-list-lite/refs/heads/main/AetrisVPN.txt",
+    "https://hub.mos.ru/akelladejavu/bunker/-/raw/main/WHITE_LIST.txt",
+    "https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl",
+    "https://hub.mos.ru/kfwl/auto/raw/main/wl",
 ]
 
 
