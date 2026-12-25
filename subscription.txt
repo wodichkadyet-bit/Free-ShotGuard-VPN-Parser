@@ -1,5 +1,4 @@
 #profile-title: ShotGuard VPN
 #profile-update-interval: 6
-#tg-last-id: outlineOpenKey=11766
+#tg-last-id: outlineOpenKey=11768
 hy2://2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6@16.216.65.131:8443?insecure=1&pinSHA256=965966efec95506f1cb862b0293b187deeb1d8db78ee40b381b9543a78ff98d6#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
-hysteria2://hy-20261223062921-c0c0dfb3%3AKJI6QxSNrQ8Lkze-fq0-iIRUHSsmfJkGvuDAhlo1DLk@hy2-us.tofreedom.ru:1935?sni=hy2-us.tofreedom.ru&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
