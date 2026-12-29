@@ -1,4 +1,4 @@
 #profile-title: ShotGuard VPN
 #profile-update-interval: 6
-#tg-last-id: outlineOpenKey=11784
+#tg-last-id: outlineOpenKey=11785
 hysteria2://REPLACE_WITH_A_STRONG_PASSWORD@23.144.4.123:20000?sni=f.8800777.xyz#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
