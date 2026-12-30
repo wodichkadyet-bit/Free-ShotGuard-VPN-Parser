@@ -1,4 +1,4 @@
 #profile-title: ShotGuard VPN
 #profile-update-interval: 6
-#tg-last-id: outlineOpenKey=11785
-hysteria2://REPLACE_WITH_A_STRONG_PASSWORD@23.144.4.123:20000?sni=f.8800777.xyz#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
+#tg-last-id: outlineOpenKey=11787
+hysteria2://NL2026hy@147.45.149.88:8443?obfs=salamander&obfs-password=SalamanderNL2026&sni=nl.nobelchat.ru#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B
