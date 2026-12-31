@@ -1,4 +1,6 @@
 #profile-title: ShotGuard VPN
 #profile-update-interval: 6
-#tg-last-id: outlineOpenKey=11790
-hy2://2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6@16.216.65.131:8443?insecure=1&pinSHA256=965966efec95506f1cb862b0293b187deeb1d8db78ee40b381b9543a78ff98d6#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
+#tg-last-id: outlineOpenKey=11813
+hysteria2://9180a5d0c6d210deafd3@198.44.19.125:8444?sni=198-44-19-125.sslip.io&obfs=salamander&obfs-password=f8ceea3b22c936043d4e#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
+hysteria2://35a9ecb40902c0046d5e3288fdd209a6@64.83.31.233:8443?sni=64.83.31.233#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
+hysteria2://abfae885c5eb764bacb3f6e4911e2e6e71b77004bcce4f24@161.114.115.174:443#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
